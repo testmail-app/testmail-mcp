@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "testmail": {
+      "type": "http",
+      "url": "https://api.testmail.app/mcp"
+    }
+  }
+}

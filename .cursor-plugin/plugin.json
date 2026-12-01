@@ -1,0 +1,30 @@
+{
+  "name": "testmail",
+  "displayName": "testmail.app",
+  "description": "Email testing MCP server for Cursor: create test email addresses and read the OTP and 2FA codes, magic links and emails your app sends, for end-to-end tests.",
+  "version": "1.0.0",
+  "author": {
+    "name": "testmail.app",
+    "url": "https://testmail.app"
+  },
+  "homepage": "https://testmail.app/mcp/",
+  "repository": "https://github.com/testmail-app/testmail-mcp",
+  "license": "MIT",
+  "keywords": [
+    "email-testing",
+    "mcp",
+    "otp",
+    "2fa",
+    "magic-link",
+    "test-email",
+    "end-to-end-testing",
+    "qa-automation",
+    "mcp-server",
+    "ai-agents",
+    "test-automation",
+    "email-api"
+  ],
+  "logo": "assets/logo.png",
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json"
+}

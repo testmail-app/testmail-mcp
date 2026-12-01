@@ -1,0 +1,9 @@
+{
+  "name": "testmail",
+  "version": "1.0.0",
+  "mcpServers": {
+    "testmail": {
+      "httpUrl": "https://api.testmail.app/mcp"
+    }
+  }
+}

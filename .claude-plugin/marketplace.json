@@ -1,0 +1,23 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "testmail",
+  "description": "testmail.app's plugins for Claude Code: the email testing MCP server and skill.",
+  "owner": {
+    "name": "testmail.app",
+    "email": "support@testmail.app"
+  },
+  "plugins": [
+    {
+      "name": "testmail",
+      "description": "Email testing MCP server for Claude Code: create test email addresses and read the OTP and 2FA codes, magic links and emails your app sends, for end-to-end tests.",
+      "version": "1.0.0",
+      "author": {
+        "name": "testmail.app",
+        "email": "support@testmail.app"
+      },
+      "source": "./",
+      "category": "development",
+      "homepage": "https://testmail.app/mcp/"
+    }
+  ]
+}
