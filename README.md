@@ -200,6 +200,7 @@ the email, then its code or link. The Claude Code and Cursor plugins include it.
 - MCP setup guide and FAQ: [testmail.app/mcp](https://testmail.app/mcp/)
 - Email testing API docs: [testmail.app/docs](https://testmail.app/docs/)
 - Official MCP Registry: `app.testmail/mcp`
+- LobeHub: [![MCP Badge](https://lobehub.com/badge/mcp/testmail-app-testmail-mcp)](https://lobehub.com/mcp/testmail-app-testmail-mcp)
 - Privacy policy: [testmail.app/privacy](https://testmail.app/privacy/)
 - Support: support@testmail.app
 
