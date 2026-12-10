@@ -118,6 +118,11 @@ To check the connection, ask your agent "Who am I on testmail.app?" It answers w
 - "Did I get any emails in the last 10 minutes?"
 - "Read me the last 3 emails in my test inbox."
 
+Or use a slash command (an MCP prompt): type `/` in Claude Code and choose `/testmail:test_email_flow` to test a
+signup, login or password reset flow end to end, or `/testmail:get_verification_code` for a fresh test email
+address and the verification code or link from its email. With the plugin, they're listed as
+`/plugin:testmail:testmail:test_email_flow` and `/plugin:testmail:testmail:get_verification_code`.
+
 To let your agent fill in your app's forms too, pair it with a browser tool such as Playwright MCP.
 
 ## Tools

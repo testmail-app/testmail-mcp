@@ -1,6 +1,6 @@
 {
   "name": "testmail",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Email testing MCP server for Claude Code: create test email addresses and read the OTP and 2FA codes, magic links and emails your app sends, for end-to-end tests.",
   "author": {
     "name": "testmail.app",
